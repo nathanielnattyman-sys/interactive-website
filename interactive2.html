@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black/70 dark:bg-blue-400">
+    <main class="text-gray-700 dark:text-gray-300 text-center flex flex-col justify-center items-center my-20 gap-6">
+        <h2 class="text-8xl text-gray-700 dark:text-white">Movie list</h2>
+        <p class="text-2xl">Get recommendation of your latest blockbuster movies to watch.
+            Lorem ipsum dolor <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus saepe illum assumenda quis itaque vitae distinctio ut possimus ducimus aliquam?</p>sit amet consectetur adipisicing elit. Adipisci, sit.
+        </p>
+        <button class="h-10 w-fit px-6 bg-black dark:bg-white animate-bounce text-white dark:text-black rounded-1g hover:bg-gray-400 transition-all duration-200 ease-in">View Movies</button>
+    </main>
+
+    <!-- Latest movies -->
+     <div class="text-center text-gray-600 animate-ping dark:text-gray-100 uppercase text-3xl">
+Latest Releases
+     </div>
+     <div class="space-y-4 w-full md:w-4/5 mx-auto my-20">
+<details class="group rounded-md border border-black">
+    <summary class="p-4 bg-gray-400 cursor pointer">THE FLASH</summary>
+    <div class="group flex p-4 bg-gray-400">
+<img src="https://th.bing.com/th/id/OIP.pVrrXdmdksrd227mhgREzQHaJf?w=156&h=201&c=7&r=0&o=7&pid=1.7&rm=3" alt="Movie Poster" class="size-40 object-cover rounded-md group-hover:w[700px]">
+<div class="flex flex-col justify-between w-3/4">
+<p class="text-lg">After a particle accelerator causes a freak storm, CSI Investigator Barry Allen is struck by lightning and falls into a coma. Months later he awakens with the power of super speed, granting him the ability to move through Central City like an unseen guardian angel.</p>
+<div class="flex items-center gap-1 text-center mt-2">
+<div>
+<p>Rating</p>
+<p>4.5</p>
+</div>
+<div>
+  <p>Time</p>
+  <p>42:30 mins</p>
+</div>
+<div>
+  <p>Reviews</p>
+  <p>100%</p>
+</div>
+</div>
+</div>
+
+</details> 
+
+<details class="group rounded-md border border-black">
+    <summary class="p-4 bg-gray-400 cursor pointer">AVATAR [FIRE AND ASH]</summary>
+    <div class="group flex bg-gray-400">
+<img src="https://th.bing.com/th?id=OIF.%2f5pTwZnAj8jrCx5ZSAPvFA&w=246&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Movie Poster" class="size-40 object-cover rounded-md group-hover:w[700px]">
+<div class="flex flex-col justify-between w-3/4">
+<p class="text-lg">The peace of the Sully family is shattered when they encounter the Ash People, a fierce tribe led by the ruthless Varang. This new clan, adapted to the volcanic regions of Pandora, has suffered greatly and is driven by a desire for power and survival. Their arrival escalates tensions on Pandora, especially as they ally with the resurrected Colonel Miles Quaritch, who returns in a Recom form, leading a new army against the Na'vi.</p>
+<div class="flex items-center gap-6 text-center mt-2">
+<div>
+<p>Rating</p>
+<p>4.5</p>
+</div>
+<div>
+  <p>Time</p>
+  <p>42:30 mins</p>
+</div>
+<div>
+  <p>Reviews</p>
+  <p>100%</p>
+</div>
+</div>
+</div>
+</details>
+
+<details class="group rounded-md border border-black">
+    <summary class="p-4 bg-gray-400 cursor pointer">KUNFU PANDA 4</summary>
+    <div class="group flex bg-gray-400">
+<img src="data:image/webp;base64,UklGRgYjAABXRUJQVlA4IPoiAADwigCdASr4ALQAPp1CmUklo6KmLTm6mMATiWRs81YickqyVxcP+P5RvHqQza29KH6w9gjoH+Z3zhvUF/YfRV6nD0L+mY/wtsGNctgX33GHiX+A+dP+x8CfmbqFvZ7Rrv36Lf23m1/Lf6j2AuCnoCfnv1iP9jyQ/sn/B9g7y6PZV+7vsy/uAhNwOO6TYHWkNw5LpU7m6ltR3xgg+uh4dlP/+sVGxjk6lh23EUWS61vkuIqMcD0Pl0xKHuxSn9vnp+kz6QCZuns7AepTWWibaaXMKuTPXqwGr6lKcxwaYmvuyW1vcsOx/07YF/AkD+7vjjCaP7MO3Cu7Xn/gqxMd0twtRSTm3dcFOUGBBOxBn0TTobt1lXQUl2kJdetfYevEofdTv7nP6sMCA1B3pqEJvU5aE8zh0QiqNC6IpiA7DtjGkvKSEaqCFkdJgn501kUpIHPxgaV1l70LOg3xBxWbzBgG5riZEwbI+lwJJM0YIDwZEUhsEVdZBalUiyqbshklo7UFfjK5wa3C92tNG64SOUjehRWkHCB/neT+Ky91sq9elG51ohpwtli7C3GxwPaX9St2rbxTP8YiaLlpLLBuc8YPxqzW92bNk0wi2wr/kDEIqQUpjXfRKqyUZJGyYuMeXmzrzUSeAU/P3+oewcBY0oHXbpf1hOqVfD/SRrgaUKqgf6oKiYDioq7lPx2r6H8US5IiHWsZVecJdbV2mf9qpY8mif0j0TLvolu06R3FTH/iK6Bsih59PTtPRIymntg4+kxQra/3M2EjDUjVkw6tz0GsUdK/uqyH4V6YPpX3Jvgf2uV7DveAcxQaKprl19P2m6vFQV6J3XGXkkP+fIrItxmMlamB/lNKVzOUKGP7MEBLJtqvRnS6dGdDiiDUnd1Dao14TMHXPd0q/P7jgm7aIwkuilsMK3pRefc3ZCiEVmN63Ao0BRLsw08btrmgsgdUE78QK4e9AQ2ZLIjLQIwWitJCyytmq5AgC6Jqy22hD0HEjC1+ijRelTyI0TrX0fdMCUTW9Po1TprM7G6l4BwBbpgfV2HFwX2WZt3uzBxU308fLMxYm+bD8tjMwE1wph+SHrNqM/n1oXyrapC4WXfe/tZkSRGjyOP1XquqjrAdQrrcu6fbcb/xMdbCZ26ibcwGhyto/rojN+ffhB+fPj7bWaoatqoTRAiabrdi8cIk7BMjphHvgwszex2ihdmJcGgcwvt6EJqCFGd//5r3yLws7PQtB2PnIlyHs/67NAumeZKJ9McIiFpOQR4POHMaFRPLAAQ0IOUTaLP2//AD2RWUBCrqhg7NsNpI2KGfT7EHXnU87/DlwXcIFiwtQWdZ917lf6+YWbA5ZySD8iO3pqxwsjkRTQipkJTd9KihnaieYZI9jGPC0LjO1MmvDK3koRWgz5rGdiUbaUw0Q11C3RQNDOMftuMwEJpmE7O/NWjhXiEzAwMqP88HjxEbvhBWITHl0n9HUKqHq3kXDllFBXdSaDYAAP7vp+7CmSlq2d+RcQPfIf2u7a+nVmLsxLH8F/rSlTykEd1ywgrvSHOBaeMlSYAUWJDK51ZjLnfPgMdu+9KintMazvYuRDcqoTvdluEjnFblkhf4Xp+mZ48st9DTDHBmHPraTn8RwjXoKZOfzo6uD/9LSqLTECUADQS6WnCCyajjTOq8nYWVrR7vhl12uzCF7+0i098BTXic9DRaAuDespsCqpDo/mTZU6cc6zKdkuyLuO7Hn/yB1Ok+s4/0aHRhVkEDCLlLz7SSjNH0YaJMRw9Ik/07LFSSGRojcTA5Sa3zlqQPul7K8G6tqipYy4T3YhcFpaGBO/86fYFBIYeRPTpAjF8kpPB9rS/vF81BwMJtl/pwgiowZ9SpvsnrvMCiRAD/irEHBeE+DeFUjVt8rgUlLolzWJN0kPNnyUgHiddw+t3wtd9hQcAkqSMqInNZoiHA/PKd/MNIZDoizpR6ZbI7Ez6rrI3oaviv9imSae0vAavOkhF4LIRrOEaFE9Iit+Vpzxzp/tc+nSUvwEP3S2G6VdBBHeBAkIO+1eyrvEel0R0oQFFWiBQdqNN5rxknGOCSdwNOCF/XD/TjEIEoyfJm/H/OgwOR/4KFuQvzd/dZ57Ivw38UKfOOEl64JLaBVdBvPXKzXl81uhdJxYRNVYJdVvAvhZqaPNb0YAeQsOH8olwNBXvsA/is1WLWA8864/r3TVWf14R1gVOZRcB6fJIu5kWiXXWTpUoOP56z0B8UfAEKVEWSWjY2/S0VnHobDUqg8abCXrqRUVTJ3HKjMe4wzKApO5HR/2v5v8NfbcVkyucOn9heODMGiq866TT+pK/FFkO2W4A3MkI0xzwEO4vWZA5/BFUOOYJpLLWtKxJaWoMT7sYKAbMm4ln5NCitegmUx9faS+YyeT99lxd5tAMlhzcwGvjLfSCCL1JO0RGHcfcSVElAWZEFQ3tKpcUb0Js3nTE4jlUOLWg7l35fJLS0/6g+R5PDhQ5n/zqeeaOowAFkp/g2Hy8w4ItzzMBuJSa1siXrjwoIVbYN8OMYehgtLih/9gnBeYuOMPHhY26gB95atBiyCsbshh7TxefxcMzXWWR9s+TEEn6EMFfdXVmz3YGqakvl+qWsMxf4PMpE/n2rjQQb4tPIIf4mlBU7p1JAmE4ioy0FKcrv70OrNLq3h7DaE5DR7SCztS4JftxNb2wLrJr6xigjmbg+PzHZsu9cGyvy7vB0SfCIvNVPDKuoT+nsGI8auO0rcg2Yj8qDUK+ZlHwP++Yi6661QH9a1Rhmzxc98a5sQDOQ0sLTTVymB03QUbplv06J1jNHPGpoSacvv261fneJP1v96kv5T6lLun98Ygk7RBVkcqfbme+g2EtBsDWmQ+eSwQd8Vj0MRl8ZRZXKzSxfLneAvDP/HYLz+eaYW29HP3AdOuNJGqPabcdxLO8My75GWIPvdd32W3SvH2JZKPKTAk+nYO/0T3wUuVpUJFXtjHyCWWjG0DnH+yxlzwpL0Vp0W5+Gfj5QTeIaehJLEzx9v4lHRpljUT7Z8eIeY5D5WKT0HSHRhY/G+TyQILdgL1AOMDE++LOSyNhrsrPuXfE+o9nPm+YQKNzyNUOhggzYwVusZ95oreWvukpBQbgbonTrlxYvx+ehKwVFY5+spetKjPEfzeY9gsx/TkEEc4UaHd3h0w+npjc9zrhOV530LSX6Qym25EOerh8kYsILNpZwx84CaYZmn0MywP+DKjZLsVPUOKJYihFLBOO7yPyG0KL9RpNvyCYXDyahHXbg62R9Vg3uncPrvvr0K3pgVM9HgVT4uEkwEGLAPwA+eEmWtnRvjkbQg7e/d2CUntFxwWKDsJrEBPJh7UegZU27dEXphjVd1Io/92JrhLcRSsbPhtbDsbeO2QiDIqJRMOKjU/j59KyyAy7s6JdBarlpHrDVuCJE25OQvuwC5MDQXakas3jx8swmpO1D2Un21Jmmljy0WUkUA+Vt56ppHKadlNQVxATXmVImrn2eNGVGlfaurZfRBNpSY2IaXVKUPfb1/+/j9cAy3IPZ1kATZ61ENIRDX1n7YUJL2p2BWk3/u4ch777cv0LhmrfXaOYo/ZMHTLyBI1e2G4ZiKev/Urqe3+W5Vnaii4Uodi/jawiihi1pT5wjBJ7SE2kKzOqwq/+j4t/R10jFfP6MgyxCZOE+U2JpmcqPh7rrLPDj6aQ+GliNFYPjOZpxxon0alGF7sDAd5TfASZQo33KXwoRZkfk9IIUBHL4dV79kAYiUEPzcYo8Nb7Li2OZKar+36/nwRzoGJ2XHDDPm7nNd4WBda7xdq7RXgzbe58Q2XGBFx2I4vi47TO7d6dmv/rIUVKWqUbDsV0fNPKwaF7osMml3/+ZeYRyB7PDTzirOCfUeco5uI9qB/vyBBS+dtpHdR6mObxYXlOxjNqgCNKR7RgDhylzXgLpLvLG4dq5yarLLHG7vwyVmkz2uatzLma68T3Usxzsi1r4OcynXycecclrApNP+Wkd3HmXEg/N9C3WUfXG0CZxGuGfH9Y4b+tCeKSplXJKVq+p8BwkaJAdGpW0Xu/E8JhYjgMD2jxjukpOeCxhUT9cD66xfmlLIzKjFgmVMjtP4x/KAm3xPESx8yaDGv1Tw2ExRRJyRRzcT9KTm8elkHTOCs8N/cRg8LjW0gZiJnOXFfEBa+8GIACblIRsffCe5zW6Fr/ZA4467/uNSDQb2Oj3jpFudxj1gbB2NsesgLn3MnqzVdGThL2LVtO3fyVq4VjNWY66BWy5DWuvAZzdNJKa9Xv5neE6ePuJG+FFAuscxy8RZX/D80f5FkuTtfgagz26h3v0Tx/z42kpIeJsruOW1Rbaa/Ch7fU20mhfzwLmVrjZ7/8YDjZLGEy+PaCE5rORRAgyNkO2Xl2KJ1t9pHz8Q+9uVvm1LaBeTvCnQY/DRItqXKGvNcju+fIy2cn4bXeD2Zcm12lUWRyOe4+qawSmeWsciuiCZOOOhEsLFN+yjt1KwbGuvlv8xR6WTky8685hyojMEG7Y5Gv2aTs+JFG1i6F5xCCdWQKL2tEOlLVTclXHis3St1xd1AdJ2XGr1Ny7wbck1cUzGjO/m/herwAv4Lf8T6B4SjzP+y6uUugsPycMMpdIWKGIuuI796fLKtj4oDg4rwdtLtgp9uYgZBA/+ku4HWyVaerP5THZv7N+MG5Cn15HVwfKy5irIijnQ6SCstAHxKRbWNccnvLZo5mK01UvZiXQR7uASubsQmEL+nx6B21CrszFKoIcCUCBEffOXLe60TcYtITVvrdTo/uqWQ1Gy8eb6AODa3DVpfZeEGdzVIuBqo5rhTalcjcQqMrxLoBRgWyvZc6dFJoRt/KIdiOUxdFmR2R8uJ9i/3lhTeLEYCV38RQZ63oS6kDALcDSrg9NwQXoDFSYy3W9IcPfuXxYaINfee6fT26POEzC1zfvljioG1NIn4rBsaVYvOzaozjKKp3FRv9dwrOCvhffsBGtOmgOVe5R/1wT6CpgMTiAKY5j0W4jpCTKLeeFp5U8OQqm4io+9i9yFKcqL3gJJ4rRpptgcyG9/6Yz5DztkEkIUYqpaiWP3kBhhuITJbL3hGtgeM8lA6aroWt7ZMestgelPAgb1yNFci/ATZ2BKMD3UNxFzuxa0empy0EPpSbOLe+Vjok/fJL4jFhy5oZYrgLEgJrcovnR2cajnGVY1L6ZpOk/DyPWaTQ9RmRbxtLk5IcLGx2MWE2vHIlLiQ4fEztoGb6qq1zDlNwdKuAYJr6ZF3K7R/2qzgwBxUeUvtqHeo3aYMDXbWFZDYl9SP/B94pRFDYBOhETiwF96i5DkOuZaVdxH562IQy17sqE/x6rvlPwn3cDN+OBQSP1gmOe36QK6gXzo85S1cw1KT4/qG/YmI74VZet4Z9U32ymrWWlknUW9pE/GwLF7/2C9G3fafXwxLtjWKMlWZ7YVJaNF/TOzafjUvf7b+XP17mSkcO73YmnwJnEDpjd6C94egiHihkfZQ4oEBE9MMA56OThcqHZ87A5CWnt4w9n+8XX1nBqcerAjAY6QUpSa4GWyNuCna4CjH8Vj/ogPbHiRlZ+pzVZywW8JXMHq9YcLuljfViLSyqpZa2ksieG62yv7bFC/JeA6h4bhUbyaa6CsmzvJQee517TEcuOxk0LerYx+46ZcfnEk7AbJHxUdo10tUbdZuSC6bJfQjiwDykY2p5YwQsJH8giHCkmdc3yq5MkGK7szf887WmttCGUlPeTDJd0fApCkBLuAr9ZFu2j5Ld8fI6kqUCCJsgAlZwC2PiJxDvSKZ2azdcW8rSBWYVn2goA1TjkEz9sUR5LmOy8TIi3T6jEIJC5C5IEULRn3ge2RZa7XMVx5RB4tp9GZiaVuLqUp5cNwTOFG/D/LDOKUlBRtoxzEUpHj5mkoHVKBP+uwrF4n8K8CZsGvioFg67z0sRm0j+23r3mVGSLNbP78MJCd9Kc0ebnMNp7ZxcQPE/gct2mWtD4kIYnXBKRxg6cA5ftPBNSxncjgJ7oLD/nMUiEgc5xwMw0wQAYyOdhi492av9xs8NTEUHvwFxTdm7WeBU9Hdz5VwHmyyy3rea2SFwqrUAvaujVgfEFuNZXAdwfbOAkSXeB3BTqJH6qNOPBVZotbfqLIr1mZc5vWbZE5+iZstwIYGhXiM1otDbgGi8zKK/XUrZqT4FHWUA9H4wI7fZH1AlsFNkOu1UBGN06p9e0sjm/P+lH34TwedCeYm/S/3noFp0PbSDVVK6GvHGFh91N+Yekc6uUP33Igx7Z/3iTj4V6U+lv8/r3NaPJx4fA15AeT2fHbhHna+fhbkc6BBH76b22aD80ElR7QZ1wnerhPopjHaNotl46gOxUy7+erSd5dZvmmMaXbZfUKITgTSORFuhFPiNr3bagjakF2zHOJeR0NSxWEg3ibPNUSf6p60krls+yfhK9l/ylPKEGKLU3byYV7IJq3IPTTNIJLQRFrx7tV3zv/yD/BoRPQuaCeO0E6dHa0UIpv4lIsPd9pc90ivIfpsHzpy/6y310DjPIgl5n+1zoWXNUJX5SkxCvp2bcJKujxCslhyB022Yssksp59O4Z2wGDLTu5J5yEEBFAHSgycSuPR7uZjq9g4kooZ0deEcEKuHmDWbiwgu8j/h9fOJ5RKruYGHu+BEtBqJUDjMev7ZNoPWa8g1yb6im5S5MPur4GOKXsc4dNP3rwdYyX0CjDkUnGRFC3cEZXiE40nNyOvfLWI/sRUGnghjuDbpPteTp17wT80IHXMc1c00XPqtfMa5G5MT+krUlVM740X3nBSDdAQiXaP5NXzoxG8NQ3kDpgbz7hUtD6xY8zhwKm1xQblvMPqZwPIjBUUm6hmPaVIUTm0tMZp8Iszp+YwO22KJIMKUhQ4ajkQvpT2s7zfQVW7VTkKkNcYKd75VIQCjXVHBBjtEflUPAs67Z/fKsRQ+jcRHqQWIgwWOchan4I3VrN742NDRJY58kQ1TtqtKo8pRN9vPXhbjWjofw2SxUw/1N8nAK5MSKuD2sfqN2Armn8AdNbD0CUMLRJ9SGzfNfdA6o04It51lWHrxUZak8J98A10v5VToJ002JsP+EV/71fj5CKzyL1v0iZsKKyRX80gwd4vsCspQx7w2kB22fkNOmo6dc3ZeF99uifeUzoQp3YRj8+KJZxiKrFsO14yk8ZwP1YGupEi17xmoe3BErNI2r1YGQwNi6PJRMClrrFrJfjUDJQcavUG7FYDHhN6o9cCGJL8rfwsS0jfA+SgXFzLKgEuT4eMG/z+HDlRswU+SXfMMUaooPloWna3t+3mk/mdUUcPcawFzuCB6rUUd3XDquN0eZENfkgvcslcyIdZnN71PjX7nx3vNwipX0hRTNJ8xEH42XkTiBCnwl241u62vGRwtM/n4+jX25VhdJXQ5q9S+aV5mRaQv4F3GCmPRupa6LwNE0ZCE7iuWsclOI4bJ/myyz8zdz2tPoKXHDAFis6jCBP/SwTNZWSrA1Qw52wi+7XVx63j2t+BZTLM70oY+X0Ahy3vBovdT/2tYgAXiKFx4oETYLv2/9zpWZ+Hb5BD5H0SF4nmNwYDYnnzPPzvfGukeEXuGfYbAAX5gqbYI+O+zyYs2qBs5DWj6OU76ufj+Hlz2i0e/hiusRPdh+ZOyelNC2oUrRZ5oYr2uUS1b3sESY2TBNvSb3T/WNwVkbRL5F+OXtSHFFOU4HK4L2moi1MmB6Zn4jywtQUcmdvIGXOK/u0//tyHZ3isKLSJWm18RmbJ1ABtbpqk7XZVs6xIf5QAAPD9rR/EG20Uyku9RbyMVdVY4S9zzWepufSw+L4BQMh7Qox+JShcBHJqYNARQxQxC7sA6Jrlk1q1dcIotfKW7+I/xtYBJYIRxiWxy4xIKFPTJ8LqvwFL+yMLbNhYiRq2T8t/hNSQJfiES9QWw5gBJTnNcYiFNvVPOAjl7y4JxJMU2hhZJI77YggiG+9EEGuGHq+IwzoU8/vMTl0LZNqn/e6DUEabb4MMLZKiEA40kH4mZCKUe22mGJzUrAfRn2PLpjkIit3F73o8TLvUBQWkhPIZMhSKFs0govteTrae7RYkIQkQWPE0chnMTnfq3bdn1CbVgcy0an4TQZ2mcwtIT1kMZsok/+aG988WtqHkJpY1LL7BJGhoD7HjNvroctrZs0vAXiyLgVvlUr+kjKl+qd1ea19gv0kNchG5Vne4midAkxZAGJCO0dODFwgLzVwPItrs9mBK2CU2J9mAwVBCySiGxlZBGBnppNuGyQ/1KBFka8vajHymm5Npg+wgtTYvOMxxeLLdudN3a5Iq57jeNUCg289120HphS53mPXaGxu3Xw3Cb+DY+Vs2pXAcdiEJNATmyXmjz5fHNMEfqUchZmZxeRLm05C60GAOjUYJ62Z6lnkX4p7R0ylo0OQ7URZ+1UQm3wYRe2OLeKIQJPjPQpiGCx2u0pn4Z6SVcoqoSnZP2NniuPN48QkWJs/8rSPtOJj6s/kf0j0ZjVtCy0G68zFv71E6/O39jl/CKhi/b4v/Tve2Zj05i4W8ETAzXhrFpqKm4hg1vOqgIGSihh3K8g7YLoVNGMKC8ijcXEnnWfWi9eJoiGbV6q93p+X9S7QhnLS01q4Lc2ZLcKz2fMBG9h2X8whaG7mMYf7XFpXqK9tCqF6P9mxaw6hbzOsvT8IIEo+6D44CiPWeC2HQ6eX0siveyKXHj0LWp6jDOZNFQezf1bY+XHnR5Mpc1WOo360bpn9Dxe1IfPKCywqSVAgM82bRLd57GpU+qIKbdz/6DBYisl6it8+JbjtUBPiL6Xni46v7P5wwAP6pfuXm0sjMVc6gIqgLObe4k5iLZwNJVfSa4z9E3o/Ji4OqetMjkjPqlUXqFDFC8ECFHJLNdTvaIK5sqgdgNChGPNYKFZMGGmbAEBMYEk2HwpRyZNN9zdKrCN+scn7Vi3ZUrE6C5WvN6UkhR2S2YyPbmp1C64YrBL14VY2SusaUKBWr2uasmlQTtEOV1jgVrUDvx+572TxzR4wKEgufeaUQ2UJgmGQTmL978SB75M+U69/9MUMs+nWTlnuE5p9ubTs8UK7qAFvGZ0ecHovokRAdD4CN0UEZfuKj/YTyRPZDdp1fX2OrwyTYCNPNQBEUzJve2f82RDfl12MuPJMXKPoCy3dO+8hTdtl3fPA+WAyDBLLWkPp0Zuc/jKyrpy1VE+W2ZVj4Z6xunArqII4dnymXuulMFe4PXFdXwmGaHeaTligOtgYw/h1znFxUk6P7mXH5HJCLb7nMUmx8nI+q268dgBtVPUKc4iqUmoySjW9hUDZoONBxoCWu0aOuRIxrz54AlqTmALLmy4JevPMRgza2Z3BTsPhM57y6hNUADS0F20C4JYDH2DlUyZyplYYuUFaINdsDisIqBQCaAaJgY1WYbRrGx8ZAvXjXAki3/ovVb8DIjPywAUrGWbMoe1m2IHRAdM04ALz6+qfs0kO6MWMGdcaBjtAp+C2H6S1lbhisF0YPRIsTaVejDqyZdos7RqRs2QDJEFylVdCcKJ00WQI6mq+YONvh6Z4i19gMwXygi/o8lbtRlwOqdQdMuA6TVSom/8Xck8gi67NIFwurczvfTof0QQFXurIFlpvFV1Ei4hy94SzrGfRTPMy3YRRr4EUkTD6VVvnuArRVuB8H/y+/9Hv7WFRmwtF8FZw29kWwSq7MjWJLVmbbujpADP6zR1wcqnVk05xuhWh+4rHehxlJpUMEocLPXoeWTJDioC+KKGTN6pYlePtc+R7omzevHJucZhsmDe9LAn40Grckf1aNarnCSLL5h5FGuyCfuMG3c1TbWl5ZtF+PC0jS0Lk8GCxOgG99vhwlHf1CG5XpeyyRrPHtSQ43a7xvb9Y5G49WIUFxCuQ9GRTynJ1ABKI7KCLpeusTfJxN1bNz/UhMmH58vAuXO/rjyim8xCe6G8oClXGUr7CJgd8Zss3aIJLKnVNpeBNQx1TcuIJVVdsfYUcmdW5OgLS8ttrJMlCOnrcPmROsgCywg8Aw6r6AiA6ruLwdXgdA7qEVndsYjrCOPiu0dxb20sTlwdcniH6ypBPj7EKZmZl5oQ1kFQrcRg+Dnf7N+jDd1jvPX4CBMpaN00/S9+TjHSi9G+Alniq1UZIR/EnWjexFVhy2BKL6dWaMT3zszi89I17cYUbeqcreJ0J1XaSMUyvWxB5JeKMxoTilu5Yl2njc6etpulcKJ7k1I8ziGjLRy6Qtq4xBzgS9soZfXRuQfk5NktWaz5JTGtLuHWe+NzTezSRVY9Hrb5XoDaiWwETZLesZrdQUVsOCj0SfA72oi8qMX7CKfLy9H/QRo0IVtZkvFmX15P9ypzfsPh3yi+4bGskxwKIsrIKKD0e59lWIG8/EVZ22OiMbM/ORVEvrHCKTfzhbSpAE6gyFrRDWJC8cu3McRWUocC/J78DP6UEEakPsYNIeX9+w1pCMTKIRaLzRsxEfKC9+xnNXF2lBjtC+/R4LC0uh2IhNCFkSoTD/6LzQV4GZ/ZJEbaSftstMrO1Ziq7hEb+JNPbX+ftTAo/HwFGdNVg1USghzxGhjGPDY2AWyhxzpAPgQ5CU5FYWrYD3L9BbbGHAs0xe0kuWxleA2b1G21n5PyA0UVpnDTzhdJQcvTnPqN1SidDzDi5R4IB/+dQ7U4tZtmpP9UP8+q+W1dfnuoszQJwZwcfUosPOk0QiGaBQzA6/Nvh96XI3CdG7QJlw7wVizaAeLWSvHpVX+JnVTkCZyj0Ri0aPdD/UjOiNbX4rv24qRLAP+jvCkfxLVwGTifzxwYbFon36nF4ncEZFVqP2nrhUYsmFrQ6BgfO5CRuqJkx7Ou4yq9KatvvN1aEigVFDGePvf3wO8M4vTpzQ3o7ijMpK8rQO34pLsbJVkAHJ3Fti4F/5xzpEZHonbP4Sfs92WJe9rja4cSCwLUluIIF01EpCgUEXogBcKvt28PPQTgI9+ps20myfq3xwg7147fXlnLnga+wiOqA+3UsYwB+DbtKSLMyutoCF30ygbcBMK8RDOIaKcfwfyFVowcjvzi5GWVOK2v/dr9PPe/ZV6fUHapp1ALBdmc7lDQenO62srAaycz43/JhymwYKkjkjrVIMqx1NoPgFOnT7eUg9somwaJuYeAXuhskGTsfqTcmr2YEVwHhlcPvQZ+vCwttp36YyQhSe/yo4ELTM9xXA3yzBI3bpVLV5O+f621PSbhtU41qM6ijGAnWleuyKxxUusB/U/hE/R7tJ/EMylq1HN4cQaRa61a8WPAI40vncLAamUqjnM12AsNQj4nq5gT2JH5U5C7BuHwuQqrUBN6ElNp5RFrqNFXf+RBrr41jETfA5M4UqvvxmuYe64ObdwgrGMA8gDGd/renNgO9HoT3M7hFm+g85/RVmJH8KtyamhN8Px6gg0+jeIq40XL7+z0zP1SJKlvea9ZdCPAjSKJYGl41nkqiRALkrpdM5LBDc+HZkqA0wEFpjRrh2aoPYhks9QCKd/GFN5JRHyXFRNJ/5iAVUJ4adXLLgnNp8BJghhwkvk/S/utu0942pdxnZs7LKIcur+5yvGE9/ibqGZQl8MIg/i1FKc/jXgCLkIsAAFMnESfHCI8tSfLPFPK+BG66Wkp2brZXZsazjMythjrR/JN++FAAdzekHPaxZgG4ZVQy4ihEw7Wb2LIrwJ/jN6RAuGNsQ5574EWP74IBFdtRl3DtUYInIZmp5o+angl36VGKA3NzISubXy4rBlDAsecz6aCSi+5qhp4hGf2rqPyMHkfOLIAq9YgyHh6B3Z31vyjWLqhhZCIzkHFThH4FPBVoGTl0B2/3r9kc5UOjlLuiOllTcvAM53L3KJ9a+dcQVgT6/muJgcJ2i0PLzvimGI4EYDL6JTK3+WcphqQxvwr+RQ3tY1EFCg4Mdb/XNllxyLyb+zmvO4VXa5gnxAAAA==" alt="Movie Poster" class="size-40 object-cover rounded-md group-hover:w[700px]">
+<div class="flex flex-col justify-between w-3/4">
+<p class="text-lg">In "Kung Fu Panda 4," Po must find a successor as the new Dragon Warrior while facing a shape-shifting sorceress named The Chameleon, who threatens to resurrect his past foes.</p>
+<div class="flex items-center gap-6 text-center mt-2">
+<div>
+<p>Rating</p>
+<p>4.0</p>
+</div>
+<div>
+  <p>Time</p>
+  <p>1hr:42mins</p>
+</div>
+<div>
+  <p>Reviews</p>
+  <p>92%</p>
+</div>
+</div>
+</div>
+</details>
+
+<details class="group rounded-md border border-black">
+    <summary class="p-4 bg-gray-400 cursor pointer">THOR: LOVE AND THUNDER</summary>
+    <div class="group flex bg-gray-400">
+<img src="https://th.bing.com/th?id=OIF.Zn4nuV%2bJEWbBpN7H4eexoQ&w=292&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Movie Poster" class="size-40 object-cover rounded-md group-hover:w[700px]">
+<div class="flex flex-col justify-between w-3/4">
+<p class="text-lg">Thor: Love and Thunder" follows Thor as he embarks on a quest for inner peace, only to be interrupted by Gorr the God Butcher, who seeks to eliminate all gods.</p>
+<div class="flex items-center gap-6 text-center mt-2">
+<div>
+<p>Rating</p>
+<p>4.0</p>
+</div>
+<div>
+  <p>Time</p>
+  <p>2hr:03mins</p>
+</div>
+<div>
+  <p>Reviews</p>
+  <p>100%</p>
+</div>
+</div>
+</div>
+</details>
+
+<details class="group rounded-md border border-black">
+    <summary class="p-4 bg-gray-400 cursor pointer">HEART EYES</summary>
+    <div class="group flex bg-gray-400">
+<img src="https://th.bing.com/th/id/OIP.O6KvZuESYBT54Sa3reug-AHaLH?w=115&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Movie Poster" class="size-40 object-cover rounded-md group-hover:w[700px]">
+<div class="flex flex-col justify-between w-3/4">
+<p class="text-lg">"Heart Eyes" is a horror romantic comedy that follows Ally and Jay as they navigate a deadly Valentine's Day while developing a romantic bond amidst the chaos of a masked killer targeting couples</p>
+<div class="flex items-center gap-6 text-center mt-2">
+<div>
+<p>Rating</p>
+<p>4.0</p>
+</div>
+<div>
+  <p>Time</p>
+  <p>2hr:03mins</p>
+</div>
+<div>
+  <p>Reviews</p>
+  <p>100%</p>
+</div>
+</div>
+</div>
+</details>
+
+</body>
+</html>
